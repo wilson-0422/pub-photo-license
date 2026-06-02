@@ -1,0 +1,1 @@
+"""Photo License Desk package."""
